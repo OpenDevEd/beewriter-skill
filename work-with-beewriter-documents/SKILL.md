@@ -1,9 +1,9 @@
 ---
-name: write-beewriter-document
+name: work-with-beewriter-documents
 description: Read, inspect, edit, create, rename, or delete BeeWriter Quarto and Markdown documents through BeeWriter's authenticated Git smart-HTTP remote. Use when a user provides a BeeWriter document URL, project URL, or Clone URL and asks to read a document, change document content or project files, publish an edit back to BeeWriter, or configure reusable BeeWriter Git-token access.
 ---
 
-# Write a BeeWriter document
+# Work with BeeWriter documents
 
 Use BeeWriter's Git remote as the external read/write surface. Clone and fetch read the persisted project snapshot; every accepted push is imported into the live collaborative project before remote `main` is updated.
 

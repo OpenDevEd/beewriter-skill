@@ -1,4 +1,0 @@
-interface:
-  display_name: "Write BeeWriter Document"
-  short_description: "Read and edit BeeWriter projects through Git"
-  default_prompt: "Use $write-beewriter-document to read or update a BeeWriter document through its Git remote."

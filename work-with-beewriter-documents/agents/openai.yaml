@@ -1,0 +1,4 @@
+interface:
+  display_name: "Work with BeeWriter Documents"
+  short_description: "Read and edit BeeWriter projects through Git"
+  default_prompt: "Use $work-with-beewriter-documents to read or update a BeeWriter document through its Git remote."
